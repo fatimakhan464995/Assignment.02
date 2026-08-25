@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student MCQ Test</title>
+<style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+    body{
+        background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+        padding:20px;
+        min-height:100vh;
+    }
+
+    .container{
+        max-width:800px;
+        margin:0 auto;
+        background:#fff;
+        padding:30px;
+        border-radius:20px;
+        box-shadow:0 10px 40px rgba(0,0,0,0.3);
+    }
+
+    h1{
+        text-align:center;
+        color:#667eea;
+        margin-bottom:10px;
+    }
+
+    .subtitle{
+        text-align:center;
+        color:#666;
+        margin-bottom:30px;
+    }
+
+    .question-box{
+        background:#f8f9ff;
+        padding:20px;
+        border-radius:12px;
+        margin-bottom:20px;
+        border-left:4px solid #667eea;
+    }
+
+    .question{
+        font-size:18px;
+        font-weight:600;
+        margin-bottom:15px;
+        color:#333;
+    }
+
+    .options label{
+        display:block;
+        background:#fff;
+        padding:12px;
+        margin:8px 0;
+        border-radius:8px;
+        cursor:pointer;
+        transition:0.3s;
+        border:2px solid #ddd;
+    }
+
+    .options label:hover{
+        border-color:#667eea;
+        background:#f0f2ff;
+    }
+
+    .options input[type="radio"]{
+        margin-right:10px;
+    }
+
+    .btn{
+        width:100%;
+        padding:15px;
+        background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+        color:#fff;
+        border:none;
+        border-radius:10px;
+        font-size:18px;
+        font-weight:600;
+        cursor:pointer;
+        margin-top:20px;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        transform:translateY(-2px);
+    }
+
+    .result{
+        display:none;
+        text-align:center;
+        padding:25px;
+        border-radius:15px;
+        margin-top:20px;
+    }
+
+    .score{
+        font-size:32px;
+        font-weight:bold;
+        margin:15px 0;
+    }
+
+    .correct{background:#d4edda !important;border-color:#28a745 !important;}
+    .wrong{background:#f8d7da !important;border-color:#dc3545 !important;}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📝 Student MCQ Test</h1>
+    <p class="subtitle">Total 10 Questions - Each 1 Mark</p>
+
+    <form id="quizForm">
+        
+        <!-- Q1 -->
+        <div class="question-box">
+            <div class="question">1. HTML ka full form kya hai?</div>
+            <div class="options">
+                <label><input type="radio" name="q1" value="a"> Hyper Text Markup Language</label>
+                <label><input type="radio" name="q1" value="b"> High Tech Machine Language</label>
+                <label><input type="radio" name="q1" value="c"> Hyper Transfer Markup Language</label>
+                <label><input type="radio" name="q1" value="d"> None of these</label>
+            </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="question-box">
+            <div class="question">2. CSS ka use kis liye hota hai?</div>
+            <div class="options">
+                <label><input type="radio" name="q2" value="a"> Data store karne ke liye</label>
+                <label><input type="radio" name="q2" value="b"> Website design karne ke liye</label>
+                <label><input type="radio" name="q2" value="c"> Logic likhne ke liye</label>
+                <label><input type="radio" name="q2" value="d"> Server chalane ke liye</label>
+            </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="question-box">
+            <div class="question">3. JavaScript kis type ki language hai?</div>
+            <div class="options">
+                <label><input type="radio" name="q3" value="a"> Programming Language</label>
+                <label><input type="radio" name="q3" value="b"> Markup Language</label>
+                <label><input type="radio" name="q3" value="c"> Styling Language</label>
+                <label><input type="radio" name="q3" value="d"> Database Language</label>
+            </div>
+        </div>
+
+        <!-- Q4 -->
+        <div class="question-box">
+            <div class="question">4. 5 + 3 * 2 ka answer kya hoga?</div>
+            <div class="options">
+                <label><input type="radio" name="q4" value="a"> 16</label>
+                <label><input type="radio" name="q4" value="b"> 11</label>
+                <label><input type="radio" name="q4" value="c"> 10</label>
+                <label><input type="radio" name="q4" value="d"> 8</label>
+            </div>
+        </div>
+
+        <!-- Q5 -->
+        <div class="question-box">
+            <div class="question">5. Pakistan ka capital kya hai?</div>
+            <div class="options">
+                <label><input type="radio" name="q5" value="a"> Karachi</label>
+                <label><input type="radio" name="q5" value="b"> Lahore</label>
+                <label><input type="radio" name="q5" value="c"> Islamabad</label>
+                <label><input type="radio" name="q5" value="d"> Peshawar</label>
+            </div>
+        </div>
+
+        <!-- Q6 -->
+        <div class="question-box">
+            <div class="question">6. for loop kitni baar chalega: for(i=1; i<=5; i++)</div>
+            <div class="options">
+                <label><input type="radio" name="q6" value="a"> 4 times</label>
+                <label><input type="radio" name="q6" value="b"> 5 times</label>
+                <label><input type="radio" name="q6" value="c"> 6 times</label>
+                <label><input type="radio" name="q6" value="d"> Infinite</label>
+            </div>
+        </div>
+
+        <!-- Q7 -->
+        <div class="question-box">
+            <div class="question">7. Computer ka brain kise kehte hain?</div>
+            <div class="options">
+                <label><input type="radio" name="q7" value="a"> RAM</label>
+                <label><input type="radio" name="q7" value="b"> CPU</label>
+                <label><input type="radio" name="q7" value="c"> Hard Disk</label>
+                <label><input type="radio" name="q7" value="d"> Monitor</label>
+            </div>
+        </div>
+
+        <!-- Q8 -->
+        <div class="question-box">
+            <div class="question">8. 1 KB me kitne Bytes hote hain?</div>
+            <div class="options">
+                <label><input type="radio" name="q8" value="a"> 1000 Bytes</label>
+                <label><input type="radio" name="q8" value="b"> 1024 Bytes</label>
+                <label><input type="radio" name="q8" value="c"> 512 Bytes</label>
+                <label><input type="radio" name="q8" value="d"> 2048 Bytes</label>
+            </div>
+        </div>
+
+        <!-- Q9 -->
+        <div class="question-box">
+            <div class="question">9. World Wide Web kisne invent ki?</div>
+            <div class="options">
+                <label><input type="radio" name="q9" value="a"> Bill Gates</label>
+                <label><input type="radio" name="q9" value="b"> Steve Jobs</label>
+                <label><input type="radio" name="q9" value="c"> Tim Berners-Lee</label>
+                <label><input type="radio" name="q9" value="d"> Mark Zuckerberg</label>
+            </div>
+        </div>
+
+        <!-- Q10 -->
+        <div class="question-box">
+            <div class="question">10. Array me elements kis index se start hote hain?</div>
+            <div class="options">
+                <label><input type="radio" name="q10" value="a"> 0</label>
+                <label><input type="radio" name="q10" value="b"> 1</label>
+                <label><input type="radio" name="q10" value="c"> -1</label>
+                <label><input type="radio" name="q10" value="d"> 10</label>
+            </div>
+        </div>
+
+        <button type="button" class="btn" onclick="submitQuiz()">Submit Test</button>
+    </form>
+
+    <div class="result" id="result">
+        <h2>🎉 Test Completed!</h2>
+        <div class="score" id="score"></div>
+        <p id="message"></p>
+    </div>
+</div>
+
+<script>
+    // Correct Answers
+    const answers = {
+        q1: "a", q2: "b", q3: "a", q4: "b", q5: "c",
+        q6: "b", q7: "b", q8: "b", q9: "c", q10: "a"
+    };
+
+    function submitQuiz(){
+        let score = 0;
+        let total = 10;
+
+        // Har question check karo
+        for(let i=1; i<=10; i++){
+            let qName = "q" + i;
+            let selected = document.querySelector(`input[name="${qName}"]:checked`);
+            let questionBox = document.querySelectorAll('.question-box')[i-1];
+
+            if(selected){
+                if(selected.value === answers[qName]){
+                    score++;
+                    selected.parentElement.classList.add('correct');
+                } else {
+                    selected.parentElement.classList.add('wrong');
+                    // Sahi answer bhi highlight karo
+                    document.querySelector(`input[name="${qName}"][value="${answers[qName]}"]`).parentElement.classList.add('correct');
+                }
+            } else {
+                // Agar skip kiya to sahi answer show karo
+                document.querySelector(`input[name="${qName}"][value="${answers[qName]}"]`).parentElement.classList.add('correct');
+            }
+        }
+
+        // Result show karo
+        document.getElementById('result').style.display = 'block';
+        document.getElementById('score').innerText = `Your Score: ${score} / ${total}`;
+        
+        let percentage = (score/total)*100;
+        let msg = "";
+        if(percentage >= 80) msg = "Excellent! 🌟";
+        else if(percentage >= 60) msg = "Good Job! 👍";
+        else if(percentage >= 40) msg = "Keep Practicing! 📚";
+        else msg = "Need more study! 💪";
+        
+        document.getElementById('message').innerText = msg + ` (${percentage}%)`;
+        
+        // Scroll to result
+        document.getElementById('result').scrollIntoView({behavior: "smooth"});
+        
+        // Submit button disable
+        document.querySelector('.btn').disabled = true;
+        document.querySelector('.btn').innerText = "Test Submitted";
+    }
+</script>
+
+</body>
+</html>
